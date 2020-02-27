@@ -29,5 +29,5 @@ QueryFirst queries live in .sql files, created with the QueryFirst template that
 
 Once in the template, your query goes after the `-- endDesignTime` flag.
 
-<img src="https://user-images.githubusercontent.com/11962703/75419461-f7bd6e80-5989-11ea-93c9-583105e261d3.png">
+![QueryFirst template](https://user-images.githubusercontent.com/11962703/75419461-f7bd6e80-5989-11ea-93c9-583105e261d3.png)
 
