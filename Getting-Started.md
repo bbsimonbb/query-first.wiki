@@ -22,7 +22,8 @@ namespace MyProject
             return new SqlConnection("Data Source=localhost;Initial Catalog=Northwind;Integrated Security=True");
         }
     }
-}```
+}
+```
 
 ### Create a query
 QueryFirst queries live in .sql files, created with the QueryFirst template that you should now see under Add => New items => Visual C#.
