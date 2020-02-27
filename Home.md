@@ -25,3 +25,5 @@ namespace MyProject
         }
     }
 }```
+### Create a query
+QueryFirst queries live in .sql files, created with the QueryFirst template that should now be offered in your selection
