@@ -28,3 +28,4 @@ namespace MyProject
 QueryFirst queries live in .sql files, created with the QueryFirst template that you should now see under Add => New items => Visual C#.
 
 Once in the template, your query goes after the `-- endDesignTime` flag.
+
