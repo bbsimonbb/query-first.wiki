@@ -1,10 +1,10 @@
 QueryFirst swings into action every time you save a QueryFirst .sql file.*
 
-## TLDR; 
+### tldr; 
 It analyses your query and (re)generates the nested .gen.cs file, which gives you a rich C# interface to your query.
 
 ***
-
+### yawn
 Generating the wrapper code requires several steps...
 * We muster all the info: the query text obviously, but also... 
     * the config from qfconfig.json (we take the first file we find, starting in the folder of the .sql file and working up).
