@@ -1,7 +1,9 @@
 Query first generated wrappers give you an interface, a repository class and a results poco. 
 
 ### The Interface
-You would never dream of coding without unit tests. The looming presence of the database at the bottom of a call stack has long been _the major obstacle to automated testing_. Having a generated interface to all your queries dramatically simplifies the implementation of tests for your application code. Your app code attacks the generated interface. In your test code, you can simply implement the interface. The editor generates your method stubs and you can instantiate and return some pocos.
+You would never dream of coding without unit tests. The looming presence of the database at the bottom of a call stack has long been _the major obstacle to automated testing_. Having a generated interface to all your queries dramatically simplifies the implementation of tests for your application code. 
+
+If you're not already using a DI container, use [poor man's DI](https://software2cents.wordpress.com/2013/03/29/poor-mans-dependency-injection/). Your app code attacks the generated interface. In your test code, you can simply implement the interface. The editor generates your method stubs and you can instantiate and return some pocos.
 
 ### The Execute methods
 ADO provides 3 ways of executing a query: Execute, ExecuteScalar() and ExecuteNonQuery(). QueryFirst adds a fourth: GetOne(). If your query returns no results, you will only see ExecuteNonQuery(). If your query uses output parameters, you won't see GetOne().
