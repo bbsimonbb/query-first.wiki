@@ -1,5 +1,5 @@
 * [Getting Started](https://github.com/bbsimonbb/query-first/wiki/Getting-Started)
-* What happens when you save
+* [What happens when you save](https://github.com/bbsimonbb/query-first/wiki/What-happens-when-you-save)
 * Rebuilding all
 * [The generated code](https://github.com/bbsimonbb/query-first/wiki/The-generated-code)
 * The user file
