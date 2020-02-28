@@ -14,7 +14,7 @@ For each of these four, we provide four overloads: with or without parameters, a
 The two common reasons for managing the connection yourself are as follows:
 * You anticipate enormous result sets, and you want to iterate through your results once without bringing the whole set into memory.
 * You want to manage manage transactions in your application code.
-Performance is generally not a good reason for managing the connection. Connection pooling means there is practically no cost to opening and closing a DB connection.
+Performance is generally not a good reason for managing the connection. Connection pooling means there is practically no cost to opening and closing a DB connection. Most times then, just use the connection-free overloads.
 
 The overloads with no parameters are just syntax sugar, allowing you to supply parameter values via object initialization. So:
 ```
@@ -26,5 +26,7 @@ new MySuperQuery()
 new MySuperQuery{CustNum = custNum}
 .Execute()
 ```
+
+Use whichever variant you prefer, but don't forget to provide values if your query requires them. Object initialization will be preferable if your query has lots of parameters.
 
 A row of results becomes an instance of the results poco. Column values become properties. Database nulls are transposed to c# nulls and vise versa.
