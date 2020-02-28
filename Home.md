@@ -1,7 +1,7 @@
 * [Getting Started](https://github.com/bbsimonbb/query-first/wiki/Getting-Started)
 * What happens when you save
 * Rebuilding all
-* The generated code
+* [The generated code](https://github.com/bbsimonbb/query-first/wiki/The-generated-code)
 * The user file
 * Renaming a query
 * Automated integration testing
