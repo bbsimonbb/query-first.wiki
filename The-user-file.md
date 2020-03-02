@@ -36,3 +36,6 @@ namespace QFConsoleOnLocalDB
 First up, the results class. You may want to add properties that present your results data differently. Do that here. We've included an empty OnLoad() method that's called after all properties have been assigned.
 
 Underneath, you'll see the partial class that completes the repository class. The method implemented here is the factory that instantiates the results class. If you need to implement polymorphic results, you will want to tailor this method.
+
+### What is read from this file ?
+The namespace and the results class name are read from this file at code generation time. You can rename your results class and your namespace by changing the values in this file, and your changes will be reproduced in the generated code.
