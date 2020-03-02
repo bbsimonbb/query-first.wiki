@@ -1,4 +1,4 @@
-![qfMerde](https://user-images.githubusercontent.com/11962703/75648092-2ba6d580-5ca3-11ea-8584-4ed5581625bd.png)
+![qfMerde](https://user-images.githubusercontent.com/11962703/75649295-ca810100-5ca6-11ea-8dfb-20f73b67cd67.png)
 
 This command rebuilds all queries in your solution. That is to say it behaves as if you opened each .sql file and saved it. Parameters are discovered (but should all be declared already), the query is test run for schema discovery and the .gen.cs file is regenerated.
 
