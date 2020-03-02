@@ -1,4 +1,4 @@
-QueryFirst swings into action every time you save a QueryFirst .sql file.*
+QueryFirst swings into action every time you save a QueryFirst .sql file.[*](#caveats)
 
 ### tldr; 
 It analyses your query and (re)generates the nested .gen.cs file, which gives you a rich C# interface to your query.
@@ -15,3 +15,6 @@ Generating the wrapper code requires several steps...
 * We "run" the query with the SCHEMA_ONLY flag set, to retrieve the result-set schema in a provider-independent fashion.
     * If this returns nothing, there's a provider-specific second attempt. For Sql Server, the second attempt calls sp_describe_first_result_set. This notably deals better with table-valued parameters, but statements that create temp tables still pose a problem. 
 * We generate the wrapper. See the next page for details.
+
+### caveats<a name="caveats"></a>
+QueryFirst will ignore .sql files that don't have "managed by QueryFirst" in them. This text is present in the template. If you want QueryFirst to keep doing it's thing, don't delete this text.
