@@ -9,4 +9,5 @@
 * Polymorphic results
 * Inserts and updates
 * Integrating with source control
+* [MySql support](https://github.com/bbsimonbb/query-first/wiki/MySql-support)
 
